@@ -1,18 +1,26 @@
-function ispalindrome(n){
-    let digit =Math.abs(n) ;
-    let reversed = 0;
-    while(digit > 0){
-        let remainder = digit % 10;
-        reversed = (reversed * 10) + remainder;
-        digit = Math.floor(digit / 10);
-    }    
-  return n < 0 ? -reversed : reversed;      
-}
-let n = Number(prompt("Enter a number to reverse: "));
-if(n==ispalindrome(n)){
-console.log("Palindrome number" + ispalindrome(n));
-}
-else{
-console.log("Not a Palindrome number" + n);
+function reverseNumber(n) {
+  let digit = n;
+  let reversed = 0;
+
+  while (digit > 0) {
+    reversed = reversed * 10 + (digit % 10);
+    digit = Math.floor(digit / 10);
+  }
+
+  return reversed;
 }
 
+function isPalindrome(n) {
+  if (n < 0) {
+    return false;
+  }
+  return n === reverseNumber(n);
+}
+
+const n = Number(prompt("Enter a number: "));
+
+if (isPalindrome(n)) {
+  console.log(`${n} is a palindrome number.`);
+} else {
+  console.log(`${n} is not a palindrome number.`);
+}
