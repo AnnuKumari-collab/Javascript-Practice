@@ -1,7 +1,7 @@
 function sumOfDigits(n) {
   let sum = 0;
 let digit = Math.abs(n);  
-    while (n > 0) {
+    while (digit > 0) {
         sum += digit % 10;
         digit = Math.floor(digit / 10);
         
