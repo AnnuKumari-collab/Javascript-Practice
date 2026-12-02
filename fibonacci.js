@@ -1,15 +1,18 @@
 function fibonacci(n) {
-  if (n < 0) {
-    return "Input should be a non-negative integer.";   
+   let a = 0;
+  let b = 1;
+  let output = "";
+
+  for (let i = 1; i <= n; i++) {
+    output += a + " ";
+    const next = a + b;
+    a = b;
+    b = next;
   }
-  if (n === 0) {
-    return 0;
-  }
-  if (n === 1) {
-    return 1;
-  }
-  return fibonacci(n - 1) + fibonacci(n - 2);       
+
+  console.log(output);
 }
+
 let n = Number(prompt("Enter a number : "));
 if (n < 0) {
   console.log("Input should be a non-negative integer.");   }
