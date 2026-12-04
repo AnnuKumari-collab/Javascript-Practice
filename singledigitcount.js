@@ -1,6 +1,9 @@
 function singleDigitCount(n,d) {
+     if (n === 0) {
+    return d === 0 ? 1 : 0;
+    }
     let count = 0;
-    let final = n;
+    let final = Math.abs(n);
     while (final > 0) {
         let digit = final % 10;
         if(d==digit){
