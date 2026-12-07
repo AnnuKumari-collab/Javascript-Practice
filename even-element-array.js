@@ -5,3 +5,4 @@ for (let i = 0; i < arr.length; i++) {
         evenArr.push(arr[i]);
     }
 }
+confirm("The even elements in the array are: " + evenArr.join(", "));
