@@ -1,0 +1,32 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+#butn{
+    background-color: lightblue;
+    color: rgb(14, 14, 34);
+    margin: 15px;
+    padding: 13px;
+    border: none;
+    border-radius: 10px;
+    position: relative;
+     overflow: hidden;
+}
+#butn::before{
+    content:" ";
+    background-color: aliceblue;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    transform: translatey(100%);
+    transition: transform 0.3s ease;
+}
+#butn:hover::before{
+    transform:translatey(0%);
+    
+}
+#butn:hover{
+    color: white;
+}
